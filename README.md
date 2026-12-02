@@ -45,7 +45,7 @@
 </tr>
 </table>
 
-### Domaines d'application de la recherche
+<h3 align="center">Domaines d'application de la recherche</h3>
 
 <table>
 <tr>
@@ -136,7 +136,7 @@ Initiation accessible à Python, en français.
 </tr>
 </table>
 
-### Research application domains
+<h3 align="center">Research application domains</h3>
 
 <table>
 <tr>
