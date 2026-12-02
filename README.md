@@ -30,7 +30,7 @@
 <td align="center" width="25%" valign="top">
 <h3>🧠</h3>
 <b>IA et recherche</b><br/>
-<sub>Projets de R&amp;D en intelligence artificielle, accompagnement scientifique, collaborations avec chercheurs et laboratoires.</sub>
+<sub>Recherche appliquée en mathématiques, programmation scientifique et intelligence artificielle. Collaborations avec chercheurs et laboratoires.</sub>
 </td>
 <td align="center" width="25%" valign="top">
 <h3>📊</h3>
@@ -44,6 +44,20 @@
 </td>
 </tr>
 </table>
+
+### Domaines d'application de la recherche
+
+<table>
+<tr>
+<td align="center" width="20%"><h3>🏥</h3><b>Santé</b></td>
+<td align="center" width="20%"><h3>💰</h3><b>Finance</b></td>
+<td align="center" width="20%"><h3>🎓</h3><b>Éducation</b></td>
+<td align="center" width="20%"><h3>🌾</h3><b>Agriculture</b></td>
+<td align="center" width="20%"><h3>➕</h3><b>Autres</b></td>
+</tr>
+</table>
+
+<div align="center"><sub>Nos travaux de recherche s'appliquent à ces secteurs, parmi d'autres.</sub></div>
 
 ### Nos publics en formation
 
@@ -107,7 +121,7 @@ Initiation accessible à Python, en français.
 <td align="center" width="25%" valign="top">
 <h3>🧠</h3>
 <b>AI and research</b><br/>
-<sub>R&amp;D projects in artificial intelligence, scientific mentoring, collaborations with researchers and laboratories.</sub>
+<sub>Applied research in mathematics, scientific programming, and artificial intelligence. Collaborations with researchers and laboratories.</sub>
 </td>
 <td align="center" width="25%" valign="top">
 <h3>📊</h3>
@@ -121,6 +135,20 @@ Initiation accessible à Python, en français.
 </td>
 </tr>
 </table>
+
+### Research application domains
+
+<table>
+<tr>
+<td align="center" width="20%"><h3>🏥</h3><b>Health</b></td>
+<td align="center" width="20%"><h3>💰</h3><b>Finance</b></td>
+<td align="center" width="20%"><h3>🎓</h3><b>Education</b></td>
+<td align="center" width="20%"><h3>🌾</h3><b>Agriculture</b></td>
+<td align="center" width="20%"><h3>➕</h3><b>Other</b></td>
+</tr>
+</table>
+
+<div align="center"><sub>Our research applies to these sectors, among others.</sub></div>
 
 ### Our training audiences
 
